@@ -1,0 +1,11 @@
+# # Firebase sensitive files
+# config/service-account.json
+# .env
+# node_modules/
+# backend/config/service-account.json
+# *.json
+# .env
+backend/config/service-account.json
+build/
+node_modules/
+.env
